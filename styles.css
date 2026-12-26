@@ -9,7 +9,7 @@ h1,h2,h3{line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0 0 .5e
 h1{font-size:clamp(36px,5vw,60px);font-weight:800}
 h2{font-size:clamp(32px,4vw,48px);font-weight:800}
 h3{font-size:clamp(24px,2.6vw,32px)}
-h4{font-size:19px;line-height:1.2;margin:0 0 6px}
+
 p{margin:0 0 1em;max-width:62ch}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .red :focus-visible{outline-color:var(--sun)}
@@ -26,20 +26,20 @@ p{margin:0 0 1em;max-width:62ch}
 .note{font-size:15px;border:1px dashed;padding:10px 14px;border-radius:6px;margin-top:20px}
 .top{position:sticky;top:0;z-index:5;background:#fff;display:flex;align-items:center;justify-content:space-between;min-height:68px;flex-wrap:wrap}
 .brand{font-weight:800;font-size:20px;text-decoration:none;letter-spacing:-.02em;padding-block:10px}
-nav{display:flex;align-items:center;gap:26px}nav a{text-decoration:none;font-weight:500}nav a:not(.btn):hover{text-decoration:underline}
+nav{display:flex;align-items:center;gap:22px}nav a{text-decoration:none;font-weight:500}nav a:not(.btn):hover{text-decoration:underline}
 #menu{display:none;min-height:44px;padding:0 16px;border:2px solid var(--ink);border-radius:6px;background:none;color:inherit;font:700 16px "Schibsted Grotesk",system-ui,sans-serif}
 .hero{background:linear-gradient(#8fcbd8,#e4eee6 70%);display:flex;flex-direction:column;min-height:min(780px,calc(100svh - 68px))}
 .hero-text{padding-top:clamp(32px,5vw,64px)}
 .hero h1{max-width:16ch}.hero p{font-size:19px;max-width:48ch}
-.scene{flex:1 1 300px;width:100%;min-height:300px;margin-top:-20px;display:block}
+.scene{flex:1 1 300px;width:100%;height:300px;object-fit:cover;object-position:50% 100%;min-height:300px;margin-top:-20px;display:block}
 .cols,.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,72px)}
 .cols p{font-size:20px;margin:0}
 .split{align-items:center}
-.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 32px}
-.tabs button{min-height:46px;padding:8px 18px;border:2px solid var(--red);border-radius:6px;background:#fff;color:var(--red);font:700 16px "Schibsted Grotesk",system-ui,sans-serif;cursor:pointer}
-.tabs [aria-pressed=true]{background:var(--red);color:#fff}
+
+
+
 .triphead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;margin-bottom:28px}
-.triphead h3{margin-bottom:.3em}.triphead p{margin:0}.price{font-weight:700;padding-bottom:10px}
+.triphead p{margin:0}.price{font-weight:700;padding-bottom:10px}
 .days{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}
 .days li{background:var(--sand);padding:22px}
 .days li:nth-child(3n+2){background:#f5d7b8}
@@ -60,13 +60,31 @@ input,select,textarea{display:block;width:100%;min-height:48px;margin-top:6px;pa
 .two{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
 form .btn{justify-content:center}form .note{margin:0}
 footer.band{background:var(--ink);color:#fff;padding-block:40px}footer strong{font-size:22px}footer p{margin:.4em 0}
-#contacts a,#direct a{margin-right:16px;display:inline-block;padding-block:8px}
-@media(max-width:860px){
+.contacts a,.footnav a{margin-right:16px;display:inline-block;padding-block:8px}
+@media(max-width:1080px){
  #menu{display:block}nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding-bottom:16px}nav.open{display:flex}
  nav a:not(.btn){padding:12px 0}
  .cols,.split,.triphead{grid-template-columns:minmax(0,1fr)}
  .days{grid-template-columns:repeat(2,minmax(0,1fr))}.days li:nth-child(n){background:var(--sand)}
  .slot{aspect-ratio:4/3}
 }
-@media(max-width:560px){.hero{overflow:hidden}.scene{flex:none;width:1052px;height:380px;margin:-24px 0 0 -112px;margin-top:auto}.hero .link{padding-left:0}.days{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.hero{overflow:hidden}.scene{flex:none;max-width:none;width:1052px;height:380px;margin:-24px 0 0 -112px;margin-top:auto}.hero .link{padding-left:0}.days{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Inner pages */
+nav [aria-current]:not(.btn){text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.pagehead{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:linear-gradient(#8fcbd8,#e4eee6)}
+.pagehead-text{align-self:center;padding:40px 32px 40px max(5vw,16px,calc((100vw - 1240px)/2))}
+.pagehead h1{font-size:clamp(36px,4.4vw,56px)}.pagehead p{font-size:19px;margin:0}
+.pagehead img{width:100%;height:340px;object-fit:cover}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px}
+.cards a{display:flex;flex-direction:column;background:var(--red);color:#fff;text-decoration:none;padding:26px;border-radius:8px}
+.cards a:hover{background:#84301b}.cards span{color:var(--sun);font-weight:700;margin-bottom:10px}
+.cards b{margin-top:auto;text-decoration:underline}
+.days h3{font-size:20px;letter-spacing:0;line-height:1.2;margin:0 0 6px}
+.triphead h2{margin:0}
+#places{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px clamp(24px,5vw,72px)}
+#places article{border-top:2px solid var(--ink);padding:20px 0}#places h2{font-size:28px;margin-bottom:.3em}#places p{margin:0}
+#media .slot{aspect-ratio:4/3}
+.contacts a{font-weight:700}.footnav{margin:0}.footnav a{text-decoration:none}.footnav a:hover{text-decoration:underline}
+footer .cols p{font-size:17px}
+@media(max-width:760px){.pagehead,#places{grid-template-columns:minmax(0,1fr)}.pagehead-text{padding:32px 16px 16px max(5vw,16px)}.pagehead img{height:230px}}
