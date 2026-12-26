@@ -9,9 +9,10 @@ const SITE = {
   gallery: []         // e.g. { src: "photos/lion.jpg", alt: "Lioness near Aruba Dam" }
 };
 
+// image: swap any drawing for a real photo, e.g. "photos/aruba.jpg".
 // price: leave "" to show "Ask Maya for a price".
 const TRIPS = [
-  { page: "trip-6-days", name: "6 day journey", title: "Six days across different camps",
+  { page: "trip-6-days", image: "art/camps.svg", name: "6 day journey", title: "Six days across different camps",
     text: "The full circuit, from red elephants to the foot of Kilimanjaro, with Maya guiding throughout.", price: "",
     days: [
       ["Voi and Aruba Dam", "Meet Maya in Voi, then an afternoon drive in Tsavo East to the water at Aruba Dam."],
@@ -20,25 +21,25 @@ const TRIPS = [
       ["Mzima Springs", "Into Tsavo West for clear pools with hippos, then the black Shetani lava flow."],
       ["Chyulu Hills", "A morning walk on the green ridges, then on to Amboseli by late afternoon."],
       ["Amboseli", "An early drive while Kilimanjaro is most often clear, time with the elephants at the swamps, then your transfer onward."]] },
-  { page: "trip-3-days", name: "3 day safari", title: "Three days in Tsavo East and West",
+  { page: "trip-3-days", image: "art/mudanda.svg", name: "3 day safari", title: "Three days in Tsavo East and West",
     text: "Two days in Tsavo East and one in Tsavo West, so you see how different the two parks are.", price: "",
     days: [
       ["Voi and Aruba Dam", "Pick-up in Voi and a first afternoon drive in Tsavo East."],
       ["Galana River", "A full day in Tsavo East: Mudanda Rock, Lugard Falls and the river."],
       ["Mzima Springs", "Cross to Tsavo West for hippos and fish in clear spring water, then your drop-off."]] },
-  { page: "trip-day-safari", name: "Day safari", title: "One full day in Tsavo East",
+  { page: "trip-day-safari", image: "art/tsavo-east.svg", name: "Day safari", title: "One full day in Tsavo East",
     text: "A good fit if you’re staying in Voi or stopping between Nairobi and the coast.", price: "",
     days: [
       ["Early start", "Pick-up in Voi and into Tsavo East while the animals are active."],
       ["Midday", "A long lunch break in the shade during the hottest hours."],
       ["Late afternoon", "A last drive by the water before heading back."]] },
-  { page: "sgr-transfers", name: "SGR transfers", title: "Picked up from the train",
+  { page: "sgr-transfers", image: "art/sgr.svg", name: "SGR transfers", title: "Picked up from the train",
     text: "Maya meets your train at Voi station and drives you to your lodge, camp or hotel, or straight out on safari.", price: "",
     days: [
       ["Send your train details", "Tell Maya your travel date, your train and how many of you are coming."],
       ["Meet at the station", "He waits for you at Voi station and helps with the bags."],
       ["Drive on", "Go to where you’re staying, or start your safari straight from the station. He can also take you back for your return train."]] },
-  { page: "trip-transfers", name: "Transfers", title: "Private transfers",
+  { page: "trip-transfers", image: "art/transfers.svg", name: "Transfers", title: "Private transfers",
     text: "Travel with someone who knows the road, and who can point out what you’re passing.", price: "",
     days: [
       ["Pick-up", "From your hotel, the airport or another town."],
@@ -76,4 +77,12 @@ const PLACES = [
   ["Observation Hill", "A short walk up for a wide view over the swamps and plains.", "Amboseli"],
   ["Enkongo Narok swamp", "Elephants wade in to feed, with hippos and water birds around them.", "Amboseli"],
   ["The dry lake bed", "Lake Amboseli is dust for most of the year. Heat haze can make it look like water.", "Amboseli"]
+];
+
+const PARKS = [
+  { page: "tsavo-east", image: "art/tsavo-east.svg", name: "Tsavo East", text: "Open plains, wide skies and the red elephants Tsavo is known for." },
+  { page: "tsavo-west", image: "art/tsavo-west.svg", name: "Tsavo West", text: "Hills, springs and black lava, with thicker bush to search." },
+  { page: "taita-hills", image: "art/taita-hills.svg", name: "Taita Hills", text: "A small private sanctuary near Voi, with cool green hills above it." },
+  { page: "chyulu-hills", image: "art/chyulu-hills.svg", name: "Chyulu Hills", text: "Soft green volcanic hills, made for walking and long views." },
+  { page: "amboseli", image: "art/amboseli.svg", name: "Amboseli", text: "Large elephant herds, green swamps and Kilimanjaro on a clear morning." }
 ];

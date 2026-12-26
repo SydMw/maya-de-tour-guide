@@ -8,8 +8,26 @@ const price = t => t.price ? "From " + esc(t.price) : "Ask Maya for a price";
 
 document.body.classList.toggle("draft", SITE.draft);
 $("#year").textContent = new Date().getFullYear();
-const nav = $("#nav"), menu = $("#menu");
+const nav = $("#nav"), menu = $("#menu"), drops = $$(".drop > button");
 menu.onclick = () => menu.setAttribute("aria-expanded", nav.classList.toggle("open"));
+const openDrop = b => drops.forEach(o => o.setAttribute("aria-expanded", o === b && o.getAttribute("aria-expanded") !== "true"));
+drops.forEach(b => { b.onclick = () => openDrop(b); });
+document.addEventListener("click", e => { if (!e.target.closest(".drop")) openDrop(null); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") openDrop(null); });
+
+const up = $("#up");
+addEventListener("scroll", () => { up.hidden = scrollY < 700; }, { passive: true });
+
+const slides = $$(".slide");
+if (slides.length) {
+  let at = 0, timer = null;
+  const pause = $(".pause"), show = n => { at = (n + slides.length) % slides.length; slides.forEach((s, i) => { s.hidden = i !== at; }); };
+  const play = on => { clearInterval(timer); timer = on ? setInterval(() => show(at + 1), 6000) : null; pause.textContent = on ? "Pause" : "Play"; };
+  $(".prev").onclick = () => { show(at - 1); play(false); };
+  $(".next").onclick = () => { show(at + 1); play(false); };
+  pause.onclick = () => play(!timer);
+  play(!matchMedia("(prefers-reduced-motion: reduce)").matches);
+}
 
 const links = [];
 if (SITE.whatsapp) links.push(`<a href="${wa("Hello Maya, I would like to ask about a safari.")}">WhatsApp</a>`);
@@ -23,11 +41,14 @@ const hide = page => $$(`nav a[href="${page}"], .footnav a[href="${page}"]`).for
 if (!SITE.draft && !media) hide("photos.html");
 if (!SITE.draft && !STORIES.length) hide("stories.html");
 
-$$("[data-trips]").forEach(el => {
-  el.className = "cards";
-  el.innerHTML = TRIPS.filter(t => t.page !== el.dataset.except).map(t => `<a href="${t.page}.html"><span>${esc(t.name)}</span>
-    <h3>${esc(t.title)}</h3><p>${esc(t.text)}</p><b>See this trip</b></a>`).join("");
+const cards = (attr, list, label) => $$(`[data-${attr}]`).forEach(el => {
+  const only = el.dataset.only && el.dataset.only.split(" ");
+  el.classList.add("cards");
+  el.innerHTML = list.filter(t => only ? only.includes(t.page) : t.page !== el.dataset.except).map(t => `<a href="${t.page}.html"><img loading="lazy" src="${esc(t.image)}" alt="">
+    <div><h3>${esc(t.title || t.name)}</h3><p>${esc(t.text)}</p><span class="btn">${label}</span></div></a>`).join("");
 });
+cards("trips", TRIPS, "See details");
+cards("parks", PARKS, "See this place");
 
 const box = $("[data-trip]");
 if (box) {

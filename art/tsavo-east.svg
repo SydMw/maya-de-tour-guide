@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8fcbd8"/><stop offset="1" stop-color="#f1e3c8"/></linearGradient><linearGradient id="hide" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b9573a"/><stop offset="1" stop-color="#7d2f1f"/></linearGradient><symbol id="ele" viewBox="0 0 300 200" overflow="visible">
+        <path fill="#5f2216" d="M112 120 114 184h27l6-62zM206 108l8 75h27l-6-80z"/>
+        <path fill="none" stroke="#6b281a" stroke-width="5" stroke-linecap="round" d="M56 72C42 86 46 104 40 126"/>
+        <path fill="url(#hide)" d="M60 60C90 25 160 25 195 45 215 28 250 35 258 65c6 25 4 45 8 75 2 20 9 25 16 20 5-2 8 5 3 10-13 11-31 2-35-20-3-20-6-35-14-45-6 7-14 10-22 9-2 16-4 36-4 71h-31c0-20-1-40-7-55-22 8-52 8-68 0-4 15-6 35-6 55H67c0-25-5-45-13-70-6-20-6-40 6-55z"/>
+        <path fill="#d67d56" opacity=".55" d="M62 60c30-34 98-34 133-14-40-10-95-9-133 14z"/>
+        <path fill="#8a3724" d="M203 52c-22-6-38 16-31 43 6 22 27 25 36 5 7-16 8-42-5-48z"/>
+        <path fill="#fff6e6" d="M238 106c6 17 20 22 34 14-11 0-18-6-22-18z"/>
+        <circle cx="234" cy="72" r="3.5" fill="#2a0f09"/>
+      </symbol><symbol id="tree" viewBox="0 0 300 260" overflow="visible">
+        <path fill="none" stroke="#3a2a1c" stroke-width="11" stroke-linecap="round" d="M150 258C146 200 156 170 148 130M150 170C130 140 100 120 80 92M152 160c20-30 50-45 72-66"/>
+        <path fill="#3f5a34" d="M4 92c10-26 44-24 58-40 24-24 62-18 82-28 32-14 62 2 78 18 26 0 62 18 74 46 4 12-20 10-40 8-40 10-74-2-104 4-40 8-70-6-100 0-22 4-52 4-48-8z"/>
+        <path fill="#62804a" d="M24 74c12-14 28-14 40-24 22-22 58-16 80-26 28-12 56 0 72 14-40-8-60 6-92 8-36 2-62 24-100 28z"/>
+      </symbol><linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e2a066"/><stop offset="1" stop-color="#c9683c"/></linearGradient></defs><path fill="url(#sky)" d="M0 0h1200v750H0z"/><path fill="#8fb3b1" d="M0 400h90l60-56h640l50 36h360v110H0z"/><path fill="#7b9a83" d="M0 440c300-34 700 14 1200-16v90H0z"/><path fill="url(#p)" d="M0 470c300-22 700 10 1200-10v290H0z"/><use href="#tree" x="830" y="200" width="330" height="286.11"/><ellipse cx="1000" cy="488" rx="180" ry="11" fill="#a94f2c" opacity=".6"/><path fill="#9c3820" d="M0 650c300-40 760 10 1200-20v120H0z"/><g fill="#7a2917" opacity=".7"><ellipse cx="380" cy="662" rx="220" ry="15"/><ellipse cx="760" cy="652" rx="120" ry="10"/></g><use href="#ele" x="0" y="0" width="300" height="200" transform="translate(130 316) scale(1.7333333333333334 1.7333333333333334)"/><use href="#ele" x="0" y="0" width="300" height="200" transform="translate(630 486) scale(0.8333333333333334 0.8333333333333334)"/></svg>

@@ -11,8 +11,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%239c3820'/%3E%3Cpath d='M5 15c1-7 21-7 22 0zM15 14h3v12h-3z' fill='%23ffd23f'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=10">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=11">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -22,20 +22,22 @@
   <a class="brand" href="index.html">Maya De Tour Guide</a>
   <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Main">
-    <a href="trips.html">Trips</a>
-    <a href="places.html" aria-current="page">Places</a>
-    <a href="maya.html">Meet Maya</a>
-    <a href="photos.html">Photos</a>
-    <a href="stories.html">Guest stories</a>
-    <a href="questions.html">Questions</a>
-    <a class="btn" href="plan.html">Plan your trip</a>
+    <a href="index.html">Home</a>
+    <div class="drop"><button type="button" aria-expanded="false" aria-controls="m-safaris">Safaris</button>
+      <div id="m-safaris"><a href="trips.html">All safaris</a><a href="trip-6-days.html">6 day journey</a><a href="trip-3-days.html">3 day safari</a><a href="trip-day-safari.html">Day safari</a><a href="sgr-transfers.html">SGR transfers</a><a href="trip-transfers.html">Private transfers</a></div></div>
+    <div class="drop"><button type="button" aria-expanded="false" aria-controls="m-destinations" class="on">Destinations</button>
+      <div id="m-destinations"><a href="places.html">All destinations</a><a href="tsavo-east.html">Tsavo East</a><a href="tsavo-west.html">Tsavo West</a><a href="taita-hills.html" aria-current="page">Taita Hills</a><a href="chyulu-hills.html">Chyulu Hills</a><a href="amboseli.html">Amboseli</a></div></div>
+    <div class="drop"><button type="button" aria-expanded="false" aria-controls="m-about">About</button>
+      <div id="m-about"><a href="maya.html">Meet Maya</a><a href="photos.html">Photos</a><a href="stories.html">Guest stories</a><a href="questions.html">Questions</a></div></div>
+    <a href="plan.html">Plan your trip</a>
   </nav>
+  <p class="contacts"></p>
 </header>
 
 <main id="main">
 <section class="pagehead">
-  <div class="pagehead-text"><h1>Taita Hills</h1><p>A small private sanctuary near Voi, with cool green hills above it.</p></div>
-  <img src="scene.svg" alt="" style="object-position:68% 100%">
+  <img src="art/taita-hills.svg" alt="">
+  <div><p class="kicker">Destinations</p><h1>Taita Hills</h1><p>A small private sanctuary near Voi, with cool green hills above it.</p></div>
 </section>
 
 <section class="band red">
@@ -49,9 +51,19 @@
   <p class="note" data-draft>Maya to confirm which places he guides in, and add any that are missing.</p>
 </section>
 
+<section class="band soft">
+  <div class="title"><p>Go with Maya</p><h2>Safaris that visit Taita Hills</h2></div>
+  <div data-trips class="rows" data-only="trip-6-days"></div>
+</section>
+
+<section class="band map">
+  <h2>Where it is</h2>
+  <iframe title="Map of Taita Hills Wildlife Sanctuary" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Taita%20Hills%20Wildlife%20Sanctuary%2C%20Kenya&amp;z=9&amp;output=embed"></iframe>
+</section>
+
 <section class="band sand">
   <h2>Goes well with</h2>
-  <div class="cards"><a href="tsavo-east.html"><span>Closest to Voi</span><h3>Tsavo East</h3><p>Open plains, wide skies and the red elephants Tsavo is known for.</p><b>See Tsavo East</b></a><a href="tsavo-west.html"><span>Springs and hills</span><h3>Tsavo West</h3><p>Hills, springs and black lava, with thicker bush to search.</p><b>See Tsavo West</b></a></div>
+  <div data-parks data-only="tsavo-east tsavo-west"></div>
 </section>
 
 <section class="band red cta">
@@ -62,13 +74,16 @@
 </main>
 
 <footer class="band">
-  <div class="cols">
+  <div class="footcols">
     <div><strong>Maya De Tour Guide</strong><p>Private guided safaris in Tsavo and beyond, Kenya.</p><p class="contacts"></p></div>
-    <p class="footnav"><a href="trips.html">Trips</a> <a href="places.html">Places</a> <a href="maya.html">Meet Maya</a> <a href="photos.html">Photos</a> <a href="stories.html">Guest stories</a> <a href="questions.html">Questions</a> <a href="plan.html">Plan your trip</a></p>
+    <div class="footnav"><h2>Safaris</h2><a href="trip-6-days.html">6 day journey</a><a href="trip-3-days.html">3 day safari</a><a href="trip-day-safari.html">Day safari</a><a href="sgr-transfers.html">SGR transfers</a><a href="trip-transfers.html">Private transfers</a></div>
+    <div class="footnav"><h2>Destinations</h2><a href="tsavo-east.html">Tsavo East</a><a href="tsavo-west.html">Tsavo West</a><a href="taita-hills.html">Taita Hills</a><a href="chyulu-hills.html">Chyulu Hills</a><a href="amboseli.html">Amboseli</a></div>
+    <div class="footnav"><h2>About</h2><a href="maya.html">Meet Maya</a><a href="photos.html">Photos</a><a href="stories.html">Guest stories</a><a href="questions.html">Questions</a><a href="plan.html">Plan your trip</a></div>
   </div>
   <p>© <span id="year"></span> Maya De Tour Guide</p>
 </footer>
-<script src="data.js?v=10"></script>
-<script src="app.js?v=10"></script>
+<a id="up" href="#main" aria-label="Back to top" hidden>↑</a>
+<script src="data.js?v=11"></script>
+<script src="app.js?v=11"></script>
 </body>
 </html>
