@@ -140,3 +140,4 @@ footer.band{background:var(--ink);color:#fff;padding-block:48px 28px}footer stro
 @media(prefers-reduced-motion:reduce){.slide,.slide img,.pagehead img{animation:none}.cards img{transition:none}.pagehead .pause{display:none}}
 .slide video,.pagehead video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
 .pagehead video{object-position:50% 58%}.pagehead video[poster*="mara"]{object-position:50% 52%}
+.pagehead .btn{margin-top:20px;text-shadow:none}
