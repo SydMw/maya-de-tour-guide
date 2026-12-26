@@ -58,7 +58,7 @@ const FAQ = [
   ["What should I pack?", "Light clothes in dull colours, a warm layer for early mornings, a hat, sunscreen, and binoculars if you have them. Leave single-use plastics at home, since they are banned in Kenya’s parks."]
 ];
 
-// Name, text, and where it belongs: "Tsavo East", "Tsavo West", "Taita Hills" or "Amboseli"
+// Name, text, and where it belongs: "Tsavo East", "Tsavo West", "Taita Hills", "Chyulu Hills" or "Amboseli"
 const PLACES = [
   ["Aruba Dam", "A wide sheet of water on the plains east of Voi. In dry months, herds come here to drink through the day.", "Tsavo East"],
   ["Mudanda Rock", "A long ridge of rock with a natural pool below it. You look down on the animals that come for water.", "Tsavo East"],
@@ -70,6 +70,9 @@ const PLACES = [
   ["Salt Lick", "A lodge raised on stilts beside a waterhole, where animals come to drink below the rooms.", "Taita Hills"],
   ["Wundanyi and the high hills", "A winding road up to cool air, terraced farms and forest birds found nowhere else.", "Taita Hills"],
   ["First World War sites", "British and German forces fought around here, and traces of their camps and forts remain.", "Taita Hills"],
+  ["The green ridges", "Walk along the grassy hilltops, with Kilimanjaro in view when the sky is clear.", "Chyulu Hills"],
+  ["Leviathan Cave", "One of the longest lava tubes in the world. Going inside needs a guide, a torch and good shoes.", "Chyulu Hills"],
+  ["Cloud forest", "Mist keeps the trees on the higher slopes damp and full of birds.", "Chyulu Hills"],
   ["Observation Hill", "A short walk up for a wide view over the swamps and plains.", "Amboseli"],
   ["Enkongo Narok swamp", "Elephants wade in to feed, with hippos and water birds around them.", "Amboseli"],
   ["The dry lake bed", "Lake Amboseli is dust for most of the year. Heat haze can make it look like water.", "Amboseli"]
