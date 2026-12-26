@@ -127,3 +127,4 @@ footer.band{background:var(--ink);color:#fff;padding-block:48px 28px}footer stro
  .slide>div{padding:40px 44px 90px}.tiles{gap:10px}.tiles li{flex-direction:column-reverse;justify-content:center;text-align:center;padding:14px 8px}
  .cards a{flex-basis:100%}.cards[data-only] a{max-width:none!important}
 }
+@media(min-width:700px){[data-parks]:not([data-only]) a{flex-basis:30%}}

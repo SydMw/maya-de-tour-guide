@@ -77,6 +77,8 @@ if (form) {
   const select = $("#f-trip"), asked = TRIPS.find(t => t.page === new URLSearchParams(location.search).get("trip"));
   select.innerHTML = [...TRIPS.map(t => t.name), "Not sure yet"].map(n => `<option>${esc(n)}</option>`).join("");
   select.value = asked ? asked.name : "Not sure yet";
+  const place = new URLSearchParams(location.search).get("place");
+  if (place) $("#f-note").value = "We would like to visit " + place + ".";
   const showTrain = () => {
     const sgr = select.value === "SGR transfers", pick = $("#f-pick");
     $("#trainrow").hidden = !sgr;

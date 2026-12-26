@@ -59,7 +59,7 @@ const FAQ = [
   ["What should I pack?", "Light clothes in dull colours, a warm layer for early mornings, a hat, sunscreen, and binoculars if you have them. Leave single-use plastics at home, since they are banned in Kenya’s parks."]
 ];
 
-// Name, text, and where it belongs: "Tsavo East", "Tsavo West", "Taita Hills", "Chyulu Hills" or "Amboseli"
+// Name, text, and where it belongs: "Tsavo East", "Tsavo West", "Taita Hills", "Chyulu Hills", "Amboseli" or "Maasai Mara"
 const PLACES = [
   ["Aruba Dam", "A wide sheet of water on the plains east of Voi. In dry months, herds come here to drink through the day.", "Tsavo East"],
   ["Mudanda Rock", "A long ridge of rock with a natural pool below it. You look down on the animals that come for water.", "Tsavo East"],
@@ -76,7 +76,10 @@ const PLACES = [
   ["Cloud forest", "Mist keeps the trees on the higher slopes damp and full of birds.", "Chyulu Hills"],
   ["Observation Hill", "A short walk up for a wide view over the swamps and plains.", "Amboseli"],
   ["Enkongo Narok swamp", "Elephants wade in to feed, with hippos and water birds around them.", "Amboseli"],
-  ["The dry lake bed", "Lake Amboseli is dust for most of the year. Heat haze can make it look like water.", "Amboseli"]
+  ["The dry lake bed", "Lake Amboseli is dust for most of the year. Heat haze can make it look like water.", "Amboseli"],
+  ["Mara River", "Hippos and large crocodiles live here all year. In migration season, herds may cross, though nobody can promise the day.", "Maasai Mara"],
+  ["The open plains", "Lions, cheetahs and hyenas hunt here, and the short grass helps you follow the action.", "Maasai Mara"],
+  ["The Mara Triangle", "The western part of the reserve, between the river and the Oloololo escarpment.", "Maasai Mara"]
 ];
 
 const PARKS = [
@@ -84,5 +87,6 @@ const PARKS = [
   { page: "tsavo-west", image: "art/tsavo-west.svg", name: "Tsavo West", text: "Hills, springs and black lava, with thicker bush to search." },
   { page: "taita-hills", image: "art/taita-hills.svg", name: "Taita Hills", text: "A small private sanctuary near Voi, with cool green hills above it." },
   { page: "chyulu-hills", image: "art/chyulu-hills.svg", name: "Chyulu Hills", text: "Soft green volcanic hills, made for walking and long views." },
-  { page: "amboseli", image: "art/amboseli.svg", name: "Amboseli", text: "Large elephant herds, green swamps and Kilimanjaro on a clear morning." }
+  { page: "amboseli", image: "art/amboseli.svg", name: "Amboseli", text: "Large elephant herds, green swamps and Kilimanjaro on a clear morning." },
+  { page: "maasai-mara", image: "art/maasai-mara.svg", name: "Maasai Mara", text: "Golden grass, big cats and, for part of the year, the great migration." }
 ];
