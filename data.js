@@ -32,10 +32,16 @@ const TRIPS = [
       ["Early start", "Pick-up in Voi and into the park while the animals are active."],
       ["Midday", "A long lunch break in the shade during the hottest hours."],
       ["Late afternoon", "A last drive by the water before heading back."]] },
+  { page: "sgr-transfers", name: "SGR transfers", title: "Picked up from the train",
+    text: "Maya meets your train at Voi station and drives you to your lodge, camp or hotel, or straight out on safari.", price: "",
+    days: [
+      ["Send your train details", "Tell Maya your travel date, your train and how many of you are coming."],
+      ["Meet at the station", "He waits for you at Voi station and helps with the bags."],
+      ["Drive on", "Go to where you’re staying, or start your safari straight from the station. He can also take you back for your return train."]] },
   { page: "trip-transfers", name: "Transfers", title: "Private transfers",
     text: "Travel with someone who knows the road, and who can point out what you’re passing.", price: "",
     days: [
-      ["Pick-up", "From Voi station, your hotel or the airport."],
+      ["Pick-up", "From your hotel, the airport or another town."],
       ["The road", "Your own vehicle, with stops when you want them."],
       ["Drop-off", "At your lodge, camp or next city."]] }
 ];

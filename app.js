@@ -54,6 +54,14 @@ if (form) {
   const select = $("#f-trip"), asked = TRIPS.find(t => t.page === new URLSearchParams(location.search).get("trip"));
   select.innerHTML = [...TRIPS.map(t => t.name), "Not sure yet"].map(n => `<option>${esc(n)}</option>`).join("");
   select.value = asked ? asked.name : "Not sure yet";
+  const showTrain = () => {
+    const sgr = select.value === "SGR transfers", pick = $("#f-pick");
+    $("#trainrow").hidden = !sgr;
+    if (sgr && !pick.value) pick.value = "Voi SGR station";
+    if (!sgr && pick.value === "Voi SGR station") pick.value = "";
+  };
+  select.onchange = showTrain;
+  showTrain();
   const pad = n => String(n).padStart(2, "0"), now = new Date();
   $("#f-date").min = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
   form.onsubmit = e => {
@@ -61,7 +69,7 @@ if (form) {
     const f = Object.fromEntries(new FormData(form));
     const date = f.date && new Date(f.date + "T00:00").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
     const msg = [`Hello Maya, my name is ${f.name.trim()}.`, `Trip: ${f.trip}`, date && `Start date: ${date}`,
-      `People: ${f.people}`, f.pick.trim() && `Pick-up: ${f.pick.trim()}`, f.note.trim() && `What we hope for: ${f.note.trim()}`].filter(Boolean).join("\n");
+      `People: ${f.people}`, f.trip === "SGR transfers" && f.train.trim() && `Train: ${f.train.trim()}`, f.pick.trim() && `Pick-up: ${f.pick.trim()}`, f.note.trim() && `What we hope for: ${f.note.trim()}`].filter(Boolean).join("\n");
     window.open(wa(msg), "_blank", "noopener");
   };
 }

@@ -76,7 +76,7 @@ nav [aria-current]:not(.btn){text-decoration:underline;text-decoration-thickness
 .pagehead-text{align-self:center;padding:40px 32px 40px max(5vw,16px,calc((100vw - 1240px)/2))}
 .pagehead h1{font-size:clamp(36px,4.4vw,56px)}.pagehead p{font-size:19px;margin:0}
 .pagehead img{width:100%;height:340px;object-fit:cover}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px}
+.cards{display:flex;flex-wrap:wrap;gap:16px}.cards a{flex:1 1 max(270px,30%)}.cards[data-except] a{flex-basis:max(250px,22%)}
 .cards a{display:flex;flex-direction:column;background:var(--red);color:#fff;text-decoration:none;padding:26px;border-radius:8px}
 .cards a:hover{background:#84301b}.cards span{color:var(--sun);font-weight:700;margin-bottom:10px}
 .cards b{margin-top:auto;text-decoration:underline}
