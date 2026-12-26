@@ -18,8 +18,8 @@ const TRIPS = [
       ["Galana River", "A full day in Tsavo East: Lugard Falls, the river bank and Mudanda Rock in the late light."],
       ["Taita Hills", "A slower day in the wildlife sanctuary below the hills."],
       ["Mzima Springs", "Into Tsavo West for clear pools with hippos, then the black Shetani lava flow."],
-      ["Amboseli", "Drive on to the swamps, where large elephant herds feed."],
-      ["Kilimanjaro morning", "An early drive while the mountain is most often clear, then your transfer onward."]] },
+      ["Chyulu Hills", "A morning walk on the green ridges, then on to Amboseli by late afternoon."],
+      ["Amboseli", "An early drive while Kilimanjaro is most often clear, time with the elephants at the swamps, then your transfer onward."]] },
   { page: "trip-3-days", name: "3 day safari", title: "Three days in Tsavo East and West",
     text: "Two days in Tsavo East and one in Tsavo West, so you see how different the two parks are.", price: "",
     days: [
