@@ -1,8 +1,8 @@
 // Everything Maya may want to change lives in this file.
 const SITE = {
   draft: true,        // false hides every draft note (also remove "noindex" in index.html)
-  whatsapp: "",       // country code first, digits only, e.g. 2547XXXXXXXX
-  phone: "",          // as it should be read, e.g. 07XX XXX XXX
+  whatsapp: "254715241310",       // country code first, digits only, e.g. 2547XXXXXXXX
+  phone: "0715 241 310",          // as it should be read, e.g. 07XX XXX XXX
   email: "",
   portrait: "",       // e.g. "photos/maya.jpg"
   video: "",          // e.g. "photos/tsavo.mp4"
