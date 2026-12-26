@@ -140,3 +140,4 @@ footer .credit{font-size:14px;max-width:none;color:#d9c8bf}
 .still img{animation-play-state:paused}
 .cards a{overflow:hidden}.cards img{transition:transform 1.2s ease-out}.cards a:hover img,.cards a:focus-visible img{transform:scale(1.08)}.cards div{position:relative;background:#fff}
 @media(prefers-reduced-motion:reduce){.slide,.slide img,.pagehead img{animation:none}.cards img{transition:none}.pagehead .pause{display:none}}
+.slide video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}

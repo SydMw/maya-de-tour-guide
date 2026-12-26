@@ -28,12 +28,22 @@ if (banner) {
 
 const slides = $$(".slide");
 if (slides.length) {
-  let at = 0, timer = null;
-  const pause = $(".pause"), show = n => { at = (n + slides.length) % slides.length; slides.forEach((s, i) => { s.hidden = i !== at; }); };
-  const play = on => { clearInterval(timer); timer = on ? setInterval(() => show(at + 1), 6000) : null; pause.textContent = on ? "Pause" : "Play"; $(".slides").classList.toggle("still", !on); };
-  $(".prev").onclick = () => { show(at - 1); if (timer) play(true); };
-  $(".next").onclick = () => { show(at + 1); if (timer) play(true); };
-  pause.onclick = () => play(!timer);
+  let at = 0, timer = null, playing = false;
+  const pause = $(".pause"), video = $(".slide video");
+  // The clip loads only when it will play: never with reduced motion or a phone's data saver on.
+  const allowed = video && !matchMedia("(prefers-reduced-motion: reduce)").matches && !navigator.connection?.saveData;
+  const film = () => {
+    if (!video) return;
+    if (!playing || video.closest(".slide").hidden) return video.pause();
+    if (!video.src && allowed) video.src = innerWidth < 700 ? video.dataset.small : video.dataset.src;
+    if (video.src) video.play().catch(() => {});
+  };
+  const wait = () => { clearTimeout(timer); if (playing) timer = setTimeout(() => show(at + 1), slides[at].contains(video) ? 14000 : 6000); };
+  const show = n => { at = (n + slides.length) % slides.length; slides.forEach((s, i) => { s.hidden = i !== at; }); film(); wait(); };
+  const play = on => { playing = on; pause.textContent = on ? "Pause" : "Play"; $(".slides").classList.toggle("still", !on); film(); wait(); };
+  $(".prev").onclick = () => { show(at - 1); };
+  $(".next").onclick = () => { show(at + 1); };
+  pause.onclick = () => play(!playing);
   play(!matchMedia("(prefers-reduced-motion: reduce)").matches);
 }
 
