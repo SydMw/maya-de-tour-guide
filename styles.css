@@ -128,3 +128,5 @@ footer.band{background:var(--ink);color:#fff;padding-block:48px 28px}footer stro
  .cards a{flex-basis:100%}.cards[data-only] a{max-width:none!important}
 }
 @media(min-width:700px){[data-parks]:not([data-only]) a{flex-basis:30%}}
+footer .credit{font-size:14px;max-width:none;color:#d9c8bf}
+.pagehead img[src*="lions"]{object-position:50% 38%}.pagehead img[src*="tsavo-east.jpg"]{object-position:50% 12%}.pagehead img[src*="amboseli.jpg"]{object-position:50% 28%}.pagehead img[src*="maasai-mara"]{object-position:50% 52%}
