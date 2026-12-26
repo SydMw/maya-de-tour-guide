@@ -58,7 +58,7 @@ const FAQ = [
   ["What should I pack?", "Light clothes in dull colours, a warm layer for early mornings, a hat, sunscreen, and binoculars if you have them. Leave single-use plastics at home, since they are banned in Kenya’s parks."]
 ];
 
-// Name, text, and where it belongs: "Tsavo East", "Tsavo West" or "Beyond"
+// Name, text, and where it belongs: "Tsavo East", "Tsavo West", "Taita Hills" or "Amboseli"
 const PLACES = [
   ["Aruba Dam", "A wide sheet of water on the plains east of Voi. In dry months, herds come here to drink through the day.", "Tsavo East"],
   ["Mudanda Rock", "A long ridge of rock with a natural pool below it. You look down on the animals that come for water.", "Tsavo East"],
@@ -66,6 +66,11 @@ const PLACES = [
   ["Mzima Springs", "Rain that fell on the Chyulu Hills comes up here as clear pools, home to hippos and fish.", "Tsavo West"],
   ["Shetani lava flow", "A field of black rock left by an eruption a few hundred years ago. Shetani means devil in Swahili.", "Tsavo West"],
   ["Ngulia", "Steep hills above a fenced sanctuary that protects black rhinos. They are shy, so seeing one takes luck and patience.", "Tsavo West"],
-  ["Taita Hills", "A private wildlife sanctuary close to Voi, small enough to know well in a day.", "Beyond"],
-  ["Amboseli", "Swamps, open plains and large elephant herds, with Kilimanjaro behind them on a clear morning.", "Beyond"]
+  ["Wildlife sanctuary", "Private land with elephants, buffalo and lions, small enough to know well in a day.", "Taita Hills"],
+  ["Salt Lick", "A lodge raised on stilts beside a waterhole, where animals come to drink below the rooms.", "Taita Hills"],
+  ["Wundanyi and the high hills", "A winding road up to cool air, terraced farms and forest birds found nowhere else.", "Taita Hills"],
+  ["First World War sites", "British and German forces fought around here, and traces of their camps and forts remain.", "Taita Hills"],
+  ["Observation Hill", "A short walk up for a wide view over the swamps and plains.", "Amboseli"],
+  ["Enkongo Narok swamp", "Elephants wade in to feed, with hippos and water birds around them.", "Amboseli"],
+  ["The dry lake bed", "Lake Amboseli is dust for most of the year. Heat haze can make it look like water.", "Amboseli"]
 ];
