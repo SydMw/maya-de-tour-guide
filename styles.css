@@ -130,3 +130,13 @@ footer.band{background:var(--ink);color:#fff;padding-block:48px 28px}footer stro
 @media(min-width:700px){[data-parks]:not([data-only]) a{flex-basis:30%}}
 footer .credit{font-size:14px;max-width:none;color:#d9c8bf}
 .pagehead img[src*="lions"]{object-position:50% 38%}.pagehead img[src*="tsavo-east.jpg"]{object-position:50% 12%}.pagehead img[src*="amboseli.jpg"]{object-position:50% 28%}.pagehead img[src*="maasai-mara"]{object-position:50% 52%}
+/* Moving photos: slow zoom and drift */
+@keyframes drift-right{from{transform:scale(1.04)}to{transform:scale(1.2) translateX(-5%)}}
+@keyframes drift-left{from{transform:scale(1.2) translateX(5%)}to{transform:scale(1.04)}}
+@keyframes appear{from{opacity:0}}
+.slide img,.pagehead img{animation:drift-right 16s ease-in-out infinite alternate;will-change:transform}
+.slide:nth-of-type(even) img{animation-name:drift-left}
+.slide{animation:appear .9s ease-out}
+.still img{animation-play-state:paused}
+.cards a{overflow:hidden}.cards img{transition:transform 1.2s ease-out}.cards a:hover img,.cards a:focus-visible img{transform:scale(1.08)}.cards div{position:relative;background:#fff}
+@media(prefers-reduced-motion:reduce){.slide,.slide img,.pagehead img{animation:none}.cards img{transition:none}.pagehead .pause{display:none}}

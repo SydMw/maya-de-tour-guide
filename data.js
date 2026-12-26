@@ -39,7 +39,7 @@ const TRIPS = [
       ["Send your train details", "Tell Maya your travel date, your train and how many of you are coming."],
       ["Meet at the station", "He waits for you at Voi station and helps with the bags."],
       ["Drive on", "Go to where you’re staying, or start your safari straight from the station. He can also take you back for your return train."]] },
-  { page: "trip-transfers", image: "photos/vehicles-small.jpg", name: "Transfers", title: "Private transfers",
+  { page: "trip-transfers", image: "photos/maasai-mara-small.jpg", name: "Transfers", title: "Private transfers",
     text: "Travel with someone who knows the road, and who can point out what you’re passing.", price: "",
     days: [
       ["Pick-up", "From your hotel, the airport or another town."],

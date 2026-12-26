@@ -18,13 +18,21 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") openDrop(nul
 const up = $("#up");
 addEventListener("scroll", () => { up.hidden = scrollY < 700; }, { passive: true });
 
+// Every moving picture can be paused.
+const banner = $(".pagehead");
+if (banner) {
+  banner.insertAdjacentHTML("beforeend", '<button type="button" class="pause">Pause</button>');
+  const b = $(".pagehead .pause");
+  b.onclick = () => { b.textContent = banner.classList.toggle("still") ? "Play" : "Pause"; };
+}
+
 const slides = $$(".slide");
 if (slides.length) {
   let at = 0, timer = null;
   const pause = $(".pause"), show = n => { at = (n + slides.length) % slides.length; slides.forEach((s, i) => { s.hidden = i !== at; }); };
-  const play = on => { clearInterval(timer); timer = on ? setInterval(() => show(at + 1), 6000) : null; pause.textContent = on ? "Pause" : "Play"; };
-  $(".prev").onclick = () => { show(at - 1); play(false); };
-  $(".next").onclick = () => { show(at + 1); play(false); };
+  const play = on => { clearInterval(timer); timer = on ? setInterval(() => show(at + 1), 6000) : null; pause.textContent = on ? "Pause" : "Play"; $(".slides").classList.toggle("still", !on); };
+  $(".prev").onclick = () => { show(at - 1); if (timer) play(true); };
+  $(".next").onclick = () => { show(at + 1); if (timer) play(true); };
   pause.onclick = () => play(!timer);
   play(!matchMedia("(prefers-reduced-motion: reduce)").matches);
 }
