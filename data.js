@@ -1,6 +1,6 @@
 // Everything Maya may want to change lives in this file.
 const SITE = {
-  draft: true,        // false hides every draft note (also remove "noindex" in each .html page)
+  draft: false,       // true shows placeholders for missing photos and stories ("noindex" in each .html page still hides the site from Google)
   whatsapp: "254715241310",       // country code first, digits only, e.g. 2547XXXXXXXX
   phone: "+254 715 241 310",          // as it should be read, e.g. +254 7XX XXX XXX
   email: "",

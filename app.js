@@ -83,8 +83,8 @@ if (box) {
 $$("[data-places]").forEach(el => {
   el.innerHTML = PLACES.filter(p => p[2] === el.dataset.places).map(([h, p]) => `<article><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join("");
 });
-put("#portrait", SITE.portrait ? `<img src="${esc(SITE.portrait)}" alt="Maya, your safari guide">`
-  : `<div class="slot"><p>A photo of Maya out guiding goes here</p></div>`);
+if (SITE.portrait) put("#portrait", `<img src="${esc(SITE.portrait)}" alt="Maya, your safari guide">`);
+else $("#portrait")?.remove();
 put("#media", media ? (SITE.video ? `<video controls playsinline preload="metadata" src="${esc(SITE.video)}"></video>` : "")
     + SITE.gallery.map(g => `<img loading="lazy" src="${esc(g.src)}" alt="${esc(g.alt)}">`).join("")
   : SITE.draft ? ["A short video from a drive", "Elephants", "Big cats", "The camps", "The vehicle", "Guests with Maya"].map(s => `<div class="slot"><p>${s}</p></div>`).join("")
