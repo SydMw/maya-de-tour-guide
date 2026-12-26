@@ -18,26 +18,30 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") openDrop(nul
 const up = $("#up");
 addEventListener("scroll", () => { up.hidden = scrollY < 700; }, { passive: true });
 
+// A clip loads only when it will play: never with reduced motion or a phone's data saver on.
+const clipsAllowed = !matchMedia("(prefers-reduced-motion: reduce)").matches && !navigator.connection?.saveData;
+const runClip = (video, on) => {
+  if (!video) return;
+  if (!on) return video.pause();
+  if (!video.src && clipsAllowed) video.src = innerWidth < 700 ? video.dataset.small : video.dataset.src;
+  if (video.src) video.play().catch(() => {});
+};
+
 // Every moving picture can be paused.
 const banner = $(".pagehead");
 if (banner) {
   banner.insertAdjacentHTML("beforeend", '<button type="button" class="pause">Pause</button>');
   const b = $(".pagehead .pause");
-  b.onclick = () => { b.textContent = banner.classList.toggle("still") ? "Play" : "Pause"; };
+  const clip = $(".pagehead video");
+  b.onclick = () => { const still = banner.classList.toggle("still"); b.textContent = still ? "Play" : "Pause"; runClip(clip, !still); };
+  runClip(clip, true);
 }
 
 const slides = $$(".slide");
 if (slides.length) {
   let at = 0, timer = null, playing = false;
   const pause = $(".pause"), video = $(".slide video");
-  // The clip loads only when it will play: never with reduced motion or a phone's data saver on.
-  const allowed = video && !matchMedia("(prefers-reduced-motion: reduce)").matches && !navigator.connection?.saveData;
-  const film = () => {
-    if (!video) return;
-    if (!playing || video.closest(".slide").hidden) return video.pause();
-    if (!video.src && allowed) video.src = innerWidth < 700 ? video.dataset.small : video.dataset.src;
-    if (video.src) video.play().catch(() => {});
-  };
+  const film = () => runClip(video, playing && !video?.closest(".slide").hidden);
   const wait = () => { clearTimeout(timer); if (playing) timer = setTimeout(() => show(at + 1), slides[at].contains(video) ? 14000 : 6000); };
   const show = n => { at = (n + slides.length) % slides.length; slides.forEach((s, i) => { s.hidden = i !== at; }); film(); wait(); };
   const play = on => { playing = on; pause.textContent = on ? "Pause" : "Play"; $(".slides").classList.toggle("still", !on); film(); wait(); };
