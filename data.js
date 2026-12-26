@@ -14,22 +14,22 @@ const TRIPS = [
   { page: "trip-6-days", name: "6 day journey", title: "Six days across different camps",
     text: "The full circuit, from red elephants to the foot of Kilimanjaro, with Maya guiding throughout.", price: "",
     days: [
-      ["Voi and Aruba Dam", "Meet Maya in Voi, then an afternoon drive to the water at Aruba Dam."],
-      ["Galana River", "Lugard Falls, the river bank and Mudanda Rock in the late light."],
+      ["Voi and Aruba Dam", "Meet Maya in Voi, then an afternoon drive in Tsavo East to the water at Aruba Dam."],
+      ["Galana River", "A full day in Tsavo East: Lugard Falls, the river bank and Mudanda Rock in the late light."],
       ["Taita Hills", "A slower day in the wildlife sanctuary below the hills."],
-      ["Mzima Springs", "Clear pools with hippos, then the black Shetani lava flow."],
+      ["Mzima Springs", "Into Tsavo West for clear pools with hippos, then the black Shetani lava flow."],
       ["Amboseli", "Drive on to the swamps, where large elephant herds feed."],
       ["Kilimanjaro morning", "An early drive while the mountain is most often clear, then your transfer onward."]] },
-  { page: "trip-3-days", name: "3 day safari", title: "Three days in Tsavo",
-    text: "Enough time to settle in and see how much the land changes from one side to the other.", price: "",
+  { page: "trip-3-days", name: "3 day safari", title: "Three days in Tsavo East and West",
+    text: "Two days in Tsavo East and one in Tsavo West, so you see how different the two parks are.", price: "",
     days: [
-      ["Voi and Aruba Dam", "Pick-up in Voi and a first drive in the afternoon."],
-      ["Galana River", "A full day out: Mudanda Rock, Lugard Falls and the river."],
-      ["Mzima Springs", "Hippos and fish in clear spring water, then your drop-off."]] },
-  { page: "trip-day-safari", name: "Day safari", title: "One full day in Tsavo",
+      ["Voi and Aruba Dam", "Pick-up in Voi and a first afternoon drive in Tsavo East."],
+      ["Galana River", "A full day in Tsavo East: Mudanda Rock, Lugard Falls and the river."],
+      ["Mzima Springs", "Cross to Tsavo West for hippos and fish in clear spring water, then your drop-off."]] },
+  { page: "trip-day-safari", name: "Day safari", title: "One full day in Tsavo East",
     text: "A good fit if you’re staying in Voi or stopping between Nairobi and the coast.", price: "",
     days: [
-      ["Early start", "Pick-up in Voi and into the park while the animals are active."],
+      ["Early start", "Pick-up in Voi and into Tsavo East while the animals are active."],
       ["Midday", "A long lunch break in the shade during the hottest hours."],
       ["Late afternoon", "A last drive by the water before heading back."]] },
   { page: "sgr-transfers", name: "SGR transfers", title: "Picked up from the train",
@@ -51,18 +51,21 @@ const STORIES = [];
 
 const FAQ = [
   ["When is the best time to visit?", "The drier months, about June to October and January to February, make animals easier to find because they gather near water. The rains bring green land, many birds and fewer vehicles."],
+  ["Should we visit Tsavo East or Tsavo West?", "Tsavo East is open and close to Voi, so it suits a short visit and is known for its red elephants. Tsavo West has hills, springs and lava, and the bush is thicker. With three days or more you can see both."],
   ["Is the trip private?", "Yes. You share the vehicle only with the people you bring and Maya."],
   ["Can you change the route for us?", "Yes. The trips here are examples. Tell Maya what matters to you and the plan is built around it."],
   ["Are park fees and camps included?", "It depends on the trip and the camps you choose. Ask Maya to list park fees, camps, meals and transport in your quote so you can see what is covered."],
   ["What should I pack?", "Light clothes in dull colours, a warm layer for early mornings, a hat, sunscreen, and binoculars if you have them. Leave single-use plastics at home, since they are banned in Kenya’s parks."]
 ];
 
+// Name, text, and where it belongs: "Tsavo East", "Tsavo West" or "Beyond"
 const PLACES = [
-  ["Aruba Dam", "A wide sheet of water on the plains east of Voi. In dry months, herds come here to drink through the day."],
-  ["Mudanda Rock", "A long ridge of rock with a natural pool below it. You look down on the animals that come for water."],
-  ["Lugard Falls", "The Galana River squeezes through smooth, carved rock. Crocodiles rest on the banks downstream."],
-  ["Mzima Springs", "Rain that fell on the Chyulu Hills comes up here as clear pools, home to hippos and fish."],
-  ["Shetani lava flow", "A field of black rock left by an eruption a few hundred years ago. Shetani means devil in Swahili."],
-  ["Taita Hills", "A private wildlife sanctuary close to Voi, small enough to know well in a day."],
-  ["Amboseli", "Swamps, open plains and large elephant herds, with Kilimanjaro behind them on a clear morning."]
+  ["Aruba Dam", "A wide sheet of water on the plains east of Voi. In dry months, herds come here to drink through the day.", "Tsavo East"],
+  ["Mudanda Rock", "A long ridge of rock with a natural pool below it. You look down on the animals that come for water.", "Tsavo East"],
+  ["Lugard Falls", "The Galana River squeezes through smooth, carved rock. Crocodiles rest on the banks downstream.", "Tsavo East"],
+  ["Mzima Springs", "Rain that fell on the Chyulu Hills comes up here as clear pools, home to hippos and fish.", "Tsavo West"],
+  ["Shetani lava flow", "A field of black rock left by an eruption a few hundred years ago. Shetani means devil in Swahili.", "Tsavo West"],
+  ["Ngulia", "Steep hills above a fenced sanctuary that protects black rhinos. They are shy, so seeing one takes luck and patience.", "Tsavo West"],
+  ["Taita Hills", "A private wildlife sanctuary close to Voi, small enough to know well in a day.", "Beyond"],
+  ["Amboseli", "Swamps, open plains and large elephant herds, with Kilimanjaro behind them on a clear morning.", "Beyond"]
 ];

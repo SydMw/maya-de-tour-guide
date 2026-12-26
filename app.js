@@ -37,7 +37,9 @@ if (box) {
     <ol class="days">${t.days.map(([h, p], n) => `<li>${numbered ? `<span>Day ${n + 1}</span>` : ""}<h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join("")}</ol>`;
 }
 
-put("#places", PLACES.map(([h, p]) => `<article><h2>${esc(h)}</h2><p>${esc(p)}</p></article>`).join(""));
+$$("[data-places]").forEach(el => {
+  el.innerHTML = PLACES.filter(p => p[2] === el.dataset.places).map(([h, p]) => `<article><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join("");
+});
 put("#portrait", SITE.portrait ? `<img src="${esc(SITE.portrait)}" alt="Maya, your safari guide">`
   : `<div class="slot"><p>A photo of Maya out guiding goes here</p></div>`);
 put("#media", media ? (SITE.video ? `<video controls playsinline preload="metadata" src="${esc(SITE.video)}"></video>` : "")
